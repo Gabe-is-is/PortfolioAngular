@@ -1,0 +1,7 @@
+@if (landingProps()?.contactInfo; as contactInfo) {
+  <app-guest [contactInfo]="contactInfo">
+    <h1>Olá mundo</h1>
+  </app-guest>
+} @else {
+  <h1>Carregando...</h1>
+}
